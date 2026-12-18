@@ -598,4 +598,4 @@ If you use twincher in your work, please cite:
 
 ## License
 
-Twincher is distributed under the [GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0). Commercial licenses are available on request: [contact@twincher.ai](mailto:contact@twincher.ai).
+Twincher is distributed under the [GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0).
